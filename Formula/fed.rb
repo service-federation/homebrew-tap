@@ -1,25 +1,25 @@
 class Fed < Formula
   desc "Run native apps and Docker dependencies as an isolated dev stack per Git worktree"
   homepage "https://github.com/service-federation/fed"
-  version "8.4.0"
+  version "8.4.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/service-federation/fed/releases/download/v8.4.0/fed-aarch64-apple-darwin.tar.xz"
-      sha256 "2ee52686bad0055459f072f9037a287a70554f6f4d47b9729064ab47738d8a1b"
+      url "https://github.com/service-federation/fed/releases/download/v8.4.1/fed-aarch64-apple-darwin.tar.xz"
+      sha256 "2dc91b8967be0d145c9d1eee5f726b33d8512aba3e759bef49f023025d7979ce"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/service-federation/fed/releases/download/v8.4.0/fed-x86_64-apple-darwin.tar.xz"
-      sha256 "768d810db3b7420c37b2fdd7e8b6d5a4817fb6fc772f1838abc7a84ec354ced9"
+      url "https://github.com/service-federation/fed/releases/download/v8.4.1/fed-x86_64-apple-darwin.tar.xz"
+      sha256 "5d2de9b12696b34d1e02c2b939211352fe1316404a63604bb4a58ac9ba2b47ca"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/service-federation/fed/releases/download/v8.4.0/fed-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ea2253181ae07502be7ab6610a86eeaf14c7a9a9fbf9dc61698de037616002bc"
+      url "https://github.com/service-federation/fed/releases/download/v8.4.1/fed-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b9a2d996cf7f2a3c3e2e414376fe2a8271010b89997ade6af3658b4aa3af6cd1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/service-federation/fed/releases/download/v8.4.0/fed-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b3421eea90a210fbdf526180c720a8e40c96cb7b4b033a3d80889d6d9e392989"
+      url "https://github.com/service-federation/fed/releases/download/v8.4.1/fed-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "4daaefd056fccdccbd4bcff2d85aaa32f13aa09f6e877f9e05e86bcc82523292"
     end
   end
   license "MIT"
